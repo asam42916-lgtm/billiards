@@ -93,8 +93,10 @@ h1{font-weight:600;font-size:38px;line-height:1.25;color:var(--green)}h1 span{fo
   #sheetIn{padding:24px 26px;max-height:100dvh}#toast{left:calc((100vw - var(--col))/2);top:16px;max-width:calc(96vw - var(--col))}
 }
 @media(orientation:landscape) and (max-height:480px){
-  #foe{padding:6px 10px 2px}#dock{padding:3px 10px 8px}#status{font-size:17px}#hint{font-size:13px;min-height:0}#mic .orb{width:36px;height:36px}#mic{min-height:44px;font-size:14px}.ctl{gap:5px}.bt{padding:3px 8px;font-size:14px}h1{font-size:30px}#sheetIn{padding:12px 20px}.row{margin-top:11px}
+  #foe{padding:6px 10px 2px}#dock{padding:3px 10px 8px}#status{font-size:17px}#hint{font-size:13px;min-height:0}#mic .orb{width:36px;height:36px}#mic{min-height:44px;font-size:14px}.ctl{gap:5px}.bt{padding:3px 8px;font-size:14px}h1{font-size:30px}#sheetIn{padding:12px 20px}.row{margin-top:11px}.note{flex-wrap:nowrap;padding:4px 8px;margin-bottom:5px}.note span{width:auto;min-width:0;font-size:14px;line-height:1.25}.note button{padding:4px 11px;flex:none}
 }
+/* جوال بالعرض وشاشته قصيرة: المايك مع الأزرار في سطر واحد */
+@media(orientation:landscape) and (max-height:400px){#mic{width:44px;flex:none;justify-content:center}#micLabel{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.ctl{flex-wrap:nowrap}.ctl .bt{padding:3px 4px;font-size:13px;min-width:0}}
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important}}
 
 :root{--bg:#1d2a27}
@@ -150,6 +152,6 @@ h1{font-weight:600;font-size:38px;line-height:1.25;color:var(--green)}h1 span{fo
 <section id="sheet"><div id="sheetIn"></div></section>
 <div id="toast" role="status"></div>
 <script>window.onerror=function(m){if(!document.body.classList.contains('ready')&&!document.getElementById('nogl')){var d=document.createElement('div');d.id='nogl';d.textContent='ما قدرنا نعرض الطاولة في هذا المتصفح. افتح الرابط في كروم أو سفاري محدّث.';document.body.append(d)}}</script>
-<script src="app.js?v=723fd892"></script>
+<script src="app.js?v=eb2d5fb2"></script>
 </body>
 </html>
